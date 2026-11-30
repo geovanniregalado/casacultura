@@ -1,34 +1,130 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Aviso de privacidad integral del sitio web de la Casa de la Cultura de Juchitán, Oaxaca.">
+  <meta name="description"
+    content="Aviso de privacidad integral del sitio web de la Casa de la Cultura de Juchitán, Oaxaca.">
   <title>Aviso de privacidad | Casa de la Cultura de Juchitán</title>
   <link rel="icon" href="img/icono.jpeg" type="image/jpeg">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/nav.css">
   <link rel="stylesheet" href="css/footer.css">
   <style>
-    .privacidad-pagina { min-height: 65vh; padding: 120px 20px 72px; background: var(--crema, #FDF6ED); }
-    .privacidad-contenedor { max-width: 900px; margin: 0 auto; }
-    .privacidad-miga { color: var(--text-mid, #6b3040); font-size: 13px; margin-bottom: 18px; }
-    .privacidad-miga a { color: inherit; text-decoration: none; }
-    .privacidad-documento { background: var(--paper, #FFFDF8); border: 1px solid rgba(90,18,41,.13); border-radius: 14px; padding: clamp(24px, 5vw, 48px); box-shadow: 0 12px 34px rgba(58,18,32,.06); }
-    .privacidad-documento h1 { color: var(--guinda-dark, #5a1229); font-family: var(--font-titles, Georgia, serif); font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 10px; }
-    .privacidad-documento .bajada { color: var(--text-mid, #6b3040); margin-bottom: 30px; }
-    .privacidad-documento h2 { color: var(--guinda, #7B1C3E); font: 600 1.15rem var(--font-subtitles, Arial, sans-serif); margin: 28px 0 10px; }
-    .privacidad-documento p, .privacidad-documento li { color: #493b35; line-height: 1.75; font-size: 15px; }
-    .privacidad-documento ul { padding-left: 22px; }
-    .privacidad-volver { display: inline-flex; align-items: center; gap: 8px; margin-top: 28px; padding: 11px 18px; background: var(--guinda-dark, #5a1229); color: #fff; border-radius: 7px; text-decoration: none; font-weight: 600; font-size: 14px; }
-    .privacidad-volver:hover { background: var(--guinda, #7B1C3E); color: #fff; }
-    @media(max-width:991px) { .navbar-custom .links { width:100%; justify-content:center; } .navbar-custom .nav-link-custom { font-size:13px; padding:.35rem .5rem !important; } }
-    @media(max-width:575px) { .privacidad-pagina { padding: 145px 14px 52px; } .navbar-brand-wrapper img { height:46px; width:46px; } .brand-text .name { font-size:1rem; } }
+    .privacidad-pagina {
+      min-height: 65vh;
+      padding: 120px 20px 72px;
+      background: var(--crema, #FDF6ED);
+    }
+
+    .privacidad-contenedor {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .privacidad-miga {
+      color: var(--text-mid, #6b3040);
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+
+    .privacidad-miga a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .privacidad-documento {
+      background: var(--paper, #FFFDF8);
+      border: 1px solid rgba(90, 18, 41, .13);
+      border-radius: 14px;
+      padding: clamp(24px, 5vw, 48px);
+      box-shadow: 0 12px 34px rgba(58, 18, 32, .06);
+    }
+
+    .privacidad-documento h1 {
+      color: var(--guinda-dark, #5a1229);
+      font-family: var(--font-titles, Georgia, serif);
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      margin-bottom: 10px;
+    }
+
+    .privacidad-documento .bajada {
+      color: var(--text-mid, #6b3040);
+      margin-bottom: 30px;
+    }
+
+    .privacidad-documento h2 {
+      color: var(--guinda, #7B1C3E);
+      font: 600 1.15rem var(--font-subtitles, Arial, sans-serif);
+      margin: 28px 0 10px;
+    }
+
+    .privacidad-documento p,
+    .privacidad-documento li {
+      color: #493b35;
+      line-height: 1.75;
+      font-size: 15px;
+    }
+
+    .privacidad-documento ul {
+      padding-left: 22px;
+    }
+
+    .privacidad-volver {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 28px;
+      padding: 11px 18px;
+      background: var(--guinda-dark, #5a1229);
+      color: #fff;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .privacidad-volver:hover {
+      background: var(--guinda, #7B1C3E);
+      color: #fff;
+    }
+
+    @media(max-width:991px) {
+      .navbar-custom .links {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .navbar-custom .nav-link-custom {
+        font-size: 13px;
+        padding: .35rem .5rem !important;
+      }
+    }
+
+    @media(max-width:575px) {
+      .privacidad-pagina {
+        padding: 145px 14px 52px;
+      }
+
+      .navbar-brand-wrapper img {
+        height: 46px;
+        width: 46px;
+      }
+
+      .brand-text .name {
+        font-size: 1rem;
+      }
+    }
   </style>
 </head>
+
 <body id="top">
   <nav class="navbar-custom" aria-label="Navegación principal">
     <div class="container">
@@ -59,40 +155,65 @@
         <h1>Aviso de privacidad integral</h1>
         <p class="bajada">Sitio web de la Casa de la Cultura de Juchitán, Oaxaca</p>
 
-        <p>La autoridad responsable de la administración de la Casa de la Cultura de Juchitán, Oaxaca, con domicilio en Belisario Domínguez s/n, Centro, C.P. 70000, Juchitán de Zaragoza, Oaxaca, es responsable del tratamiento de los datos personales que se recaban a través del formulario de contacto de este sitio web, conforme a las disposiciones aplicables en materia de protección de datos personales.</p>
+        <p>La autoridad responsable de la administración de la Casa de la Cultura de Juchitán, Oaxaca, con domicilio en
+          Belisario Domínguez s/n, Centro, C.P. 70000, Juchitán de Zaragoza, Oaxaca, es responsable del tratamiento de
+          los datos personales que se recaban a través del formulario de contacto de este sitio web, conforme a las
+          disposiciones aplicables en materia de protección de datos personales.</p>
 
         <h2>1. Datos personales que se recaban</h2>
         <p>Cuando una persona utiliza el formulario de contacto del sitio, se solicitan los siguientes datos:</p>
-        <ul><li>Nombre.</li><li>Correo electrónico.</li><li>Asunto del mensaje.</li><li>Contenido del mensaje.</li></ul>
-        <p>Se recomienda no incluir en el mensaje datos personales sensibles, documentos de identidad ni información confidencial que no sea necesaria para atender la solicitud.</p>
+        <ul>
+          <li>Nombre.</li>
+          <li>Correo electrónico.</li>
+          <li>Asunto del mensaje.</li>
+          <li>Contenido del mensaje.</li>
+        </ul>
+        <p>Se recomienda no incluir en el mensaje datos personales sensibles, documentos de identidad ni información
+          confidencial que no sea necesaria para atender la solicitud.</p>
 
         <h2>2. Finalidades del tratamiento</h2>
         <p>Los datos personales serán utilizados para las siguientes finalidades:</p>
-        <ul><li>Atender dudas, comentarios y solicitudes de información relacionadas con la Casa de la Cultura.</li><li>Dar seguimiento y, en su caso, responder los mensajes recibidos.</li><li>Mantener comunicación con las personas interesadas en las actividades, servicios y eventos culturales.</li></ul>
+        <ul>
+          <li>Atender dudas, comentarios y solicitudes de información relacionadas con la Casa de la Cultura.</li>
+          <li>Dar seguimiento y, en su caso, responder los mensajes recibidos.</li>
+          <li>Mantener comunicación con las personas interesadas en las actividades, servicios y eventos culturales.
+          </li>
+        </ul>
 
 
         <h2>3. Fundamento para el tratamiento</h2>
-  
-        <p>El tratamiento de los datos personales se realiza para el cumplimiento de las atribuciones y funciones institucionales relacionadas con la atención de solicitudes de información y la difusión de actividades culturales, de conformidad con la legislación aplicable en materia de protección de datos personales.</p>
+
+        <p>El tratamiento de los datos personales se realiza para el cumplimiento de las atribuciones y funciones
+          institucionales relacionadas con la atención de solicitudes de información y la difusión de actividades
+          culturales, de conformidad con la legislación aplicable en materia de protección de datos personales.</p>
 
         <h2>4. Transferencias y servicios tecnológicos</h2>
 
-        <p>Los datos personales podrán ser tratados mediante herramientas tecnológicas utilizadas para recibir y gestionar los mensajes enviados a través de este sitio. No se comunicarán a terceros, salvo que exista una disposición legal que así lo establezca o resulte necesario para atender la solicitud conforme a la normativa aplicable.</p>
+        <p>Los datos personales podrán ser tratados mediante herramientas tecnológicas utilizadas para recibir y
+          gestionar los mensajes enviados a través de este sitio. No se comunicarán a terceros, salvo que exista una
+          disposición legal que así lo establezca o resulte necesario para atender la solicitud conforme a la normativa
+          aplicable.</p>
 
         <h2>5. Conservación y medidas de seguridad</h2>
 
-        <p>Los datos personales se conservarán durante el tiempo necesario para atender la solicitud y cumplir las obligaciones legales y archivísticas aplicables. Se adoptarán las medidas administrativas, técnicas y físicas necesarias para protegerlos contra daño, pérdida, alteración, destrucción o uso, acceso o tratamiento no autorizado.</p>
+        <p>Los datos personales se conservarán durante el tiempo necesario para atender la solicitud y cumplir las
+          obligaciones legales y archivísticas aplicables. Se adoptarán las medidas administrativas, técnicas y físicas
+          necesarias para protegerlos contra daño, pérdida, alteración, destrucción o uso, acceso o tratamiento no
+          autorizado.</p>
 
         <h2>6. Derechos de las personas titulares</h2>
-        <p>Las personas titulares podrán ejercer sus derechos de acceso, rectificación, cancelación y oposición (ARCO), así como los demás derechos reconocidos por la legislación aplicable, mediante los procedimientos y ante la unidad de transparencia o área competente de la autoridad responsable.</p>
+        <p>Las personas titulares podrán ejercer sus derechos de acceso, rectificación, cancelación y oposición (ARCO),
+          así como los demás derechos reconocidos por la legislación aplicable, mediante los procedimientos y ante la
+          unidad de transparencia o área competente de la autoridad responsable.</p>
 
         <h2>7. Cambios al aviso de privacidad</h2>
-        <p>Las modificaciones a este aviso deberán ser aprobadas por la autoridad responsable y publicadas en este mismo apartado del sitio web.</p>
+        <p>Las modificaciones a este aviso deberán ser aprobadas por la autoridad responsable y publicadas en este mismo
+          apartado del sitio web.</p>
 
         <h2>8. Fecha de actualización</h2>
         <p>29 de noviembre de 2026.</p>
 
-        <a class="privacidad-volver" href="./index.html#contacto"><i class="bi bi-arrow-left"></i> Volver al sitio web</a>
+        <a class="privacidad-volver" href="./index.html"><i class="bi bi-arrow-left"></i> Volver al sitio web</a>
       </article>
     </div>
   </main>
@@ -108,4 +229,5 @@
   </footer>
   <script>document.getElementById('anio').textContent = new Date().getFullYear();</script>
 </body>
+
 </html>
