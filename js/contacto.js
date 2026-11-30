@@ -2,11 +2,28 @@
   const FORMSPREE_ENDPOINT = "https://formspree.io/f/xljdpzve";
 
   const form = document.getElementById("form-contacto");
+  if (!form) return;
+
   const btnEnviar = document.getElementById("btn-enviar");
+  const aceptaPrivacidad = document.getElementById("acepta-privacidad");
   const estado = document.getElementById("estado-formulario");
+
+  // El envío solo se habilita cuando la persona marca expresamente la casilla.
+  const actualizarBoton = () => {
+    btnEnviar.disabled = !aceptaPrivacidad.checked;
+  };
+
+  aceptaPrivacidad.addEventListener("change", actualizarBoton);
+  actualizarBoton();
 
   form.addEventListener("submit", async (evento) => {
     evento.preventDefault();
+
+    if (!aceptaPrivacidad.checked) {
+      actualizarBoton();
+      aceptaPrivacidad.focus();
+      return;
+    }
 
     btnEnviar.disabled = true;
     btnEnviar.textContent = "Enviando…";
@@ -32,8 +49,8 @@
         "No se pudo enviar el mensaje. Intenta de nuevo o escríbenos por WhatsApp.";
       estado.className = "contacto-mensaje-estado error";
     } finally {
-      btnEnviar.disabled = false;
       btnEnviar.textContent = "Enviar mensaje";
+      actualizarBoton();
     }
   });
 })();

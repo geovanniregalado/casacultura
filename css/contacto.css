@@ -174,3 +174,44 @@
 
   .contacto-mensaje-estado.exito { display: block; color: #2d6b3f; }
   .contacto-mensaje-estado.error { display: block; color: #a12b2b; }
+
+  .contacto-privacidad {
+    margin: 2px 0 14px;
+    color: #6b5b50;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .contacto-privacidad a {
+    color: var(--guinda-dark, #5a1229);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+
+/* Casilla de aceptación del aviso de privacidad */
+.contacto-consentimiento {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 4px 0 16px;
+  color: #6b5b50;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.contacto-consentimiento input {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  margin-top: 1px;
+  accent-color: #6b1a35;
+  cursor: pointer;
+}
+.contacto-consentimiento label { cursor: pointer; }
+.contacto-consentimiento a {
+  color: var(--guinda-dark, #5a1229);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

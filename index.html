@@ -332,9 +332,9 @@
         </div>
         <div class="mv-texto">
 
-          <h3 class="mv-titulo" data-aos="zoom-in">Misión</h3>
-          <div class="mv-cuerda"></div>
-          <p class="mv-parrafo" data-aos="zoom-in">
+          <h3 class="mv-titulo" data-aos="fade-up">Misión</h3>
+          <div class="mv-cuerda" data-aos="fade-up"></div>
+          <p class=" mv-parrafo" data-aos="fade-up">
             Contribuir al desarrollo cultural, artístico e identitario de los habitantes del Istmo
             Oaxaqueño a través de la investigación, enseñanza y preservación de las artes en
             vinculación con la sociedad, fortaleciendo la cultura zapoteca del Istmo, el desarrollo
@@ -352,10 +352,11 @@
         </div>
         <div class="mv-texto">
 
-          <h3 class="mv-titulo" data-aos="zoom-in">Visión</h3>
-          <div class="mv-cuerda"></div>
+          <h3 class="mv-titulo" data-aos="fade-up">Visión</h3>
+          <div class=" mv-cuerda" data-aos="fade-up">
+          </div>
 
-          <p class="mv-parrafo" data-aos="zoom-in">
+          <p class="mv-parrafo" data-aos="fade-up">
             Ser uno de los referentes más importantes a nivel nacional en cuanto a exhibición,
             investigación y divulgación de las artes en un contexto local y contemporáneo,
             promoviendo el desarrollo cultural e identitario de la comunidad zapoteca del Istmo
@@ -373,11 +374,11 @@
           <img class="pieza-mision" data-src="img/svg/PIEZA-43-nueva.svg" alt="Pieza 43" width="500">
         </div>
         <div class="mv-texto">
-          <h3 class="mv-titulo" data-aos="zoom-in">Objetivos</h3>
-          <div class="mv-cuerda"></div>
+          <h3 class="mv-titulo" data-aos="fade-up">Objetivos</h3>
+          <div class="mv-cuerda" data-aos="fade-up"></div>
 
           <ul class="mv-objetivos">
-            <li data-aos="zoom-in">
+            <li data-aos="fade-up">
               <span>
                 <i class="bi bi-arrow-right"></i> Promover y difundir las expresiones artísticas y culturales de la
                 región para
@@ -1031,7 +1032,12 @@
             <label for="c-mensaje">Mensaje</label>
             <textarea id="c-mensaje" name="mensaje" required></textarea>
           </div>
-          <button type="submit" class="contacto-enviar" id="btn-enviar">Enviar mensaje</button>
+          <div class="contacto-consentimiento">
+            <input type="checkbox" id="acepta-privacidad" name="acepta_privacidad" value="Sí" required>
+            <label for="acepta-privacidad">He leído y acepto el <a href="./aviso-privacidad.html">aviso de
+                privacidad</a>.</label>
+          </div>
+          <button type="submit" class="contacto-enviar" id="btn-enviar" disabled>Enviar mensaje</button>
           <div class="contacto-mensaje-estado" id="estado-formulario"></div>
         </form>
       </div>
@@ -1099,7 +1105,7 @@
 
       <div class="pie__base">
         <p>© <span id="anio"></span> Casa de la Cultura de Juchitán, Oaxaca.</p>
-        <a href="#">Aviso de privacidad</a>
+        <a href="./aviso-privacidad.html">Aviso de privacidad</a>
         <a class="pie__subir" href="#inicio">Volver arriba <i class="bi bi-arrow-up" aria-hidden="true"></i></a>
       </div>
     </div>

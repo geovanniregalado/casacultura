@@ -1,5 +1,5 @@
 .revista {
-    --rev-guinda: var(--guinda);
+    --rev-guinda: var(--guinda-dark);
     --rev-dorado: var(--oro-light);
     position: relative;
     padding: clamp(48px, 7vw, 92px) 0;
