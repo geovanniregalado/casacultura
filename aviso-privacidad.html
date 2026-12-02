@@ -96,54 +96,52 @@
       color: #fff;
     }
 
-    @media(max-width:991px) {
-      .navbar-custom .links {
-        width: 100%;
-        justify-content: center;
-      }
-
-      .navbar-custom .nav-link-custom {
-        font-size: 13px;
-        padding: .35rem .5rem !important;
-      }
-    }
 
     @media(max-width:575px) {
       .privacidad-pagina {
         padding: 145px 14px 52px;
-      }
-
-      .navbar-brand-wrapper img {
-        height: 46px;
-        width: 46px;
-      }
-
-      .brand-text .name {
-        font-size: 1rem;
       }
     }
   </style>
 </head>
 
 <body id="top">
-  <nav class="navbar-custom" aria-label="Navegación principal">
+  <!-- NAVBAR -->
+  <nav class="navbar-custom">
     <div class="container">
       <div class="d-flex align-items-center justify-content-between w-100 flex-wrap gap-2">
-        <a class="navbar-brand-wrapper text-decoration-none" href="./index.html" style="color:inherit">
-          <img src="./img/icono.jpeg" alt="">
+        <!-- Brand -->
+        <div class="navbar-brand-wrapper">
+          <img src="img/icono.jpeg" alt="" srcset="">
           <div class="brand-text">
             <div class="name">CASA DE LA CULTURA</div>
             <div class="sub">Juchitán, Oaxaca</div>
           </div>
-        </a>
+        </div>
 
-        <div class="d-flex align-items-center flex-wrap gap-1 links">
-          <a href="./index.html#inicio" class="nav-link-custom">Inicio</a>
+        <!-- Nav links (desktop) -->
+        <div class="d-none d-lg-flex align-items-center gap-1 links">
+          <a href="./index.html#inicio" class="nav-link-custom active">Inicio</a>
           <a href="./index.html#efemerides" class="nav-link-custom">Efemérides</a>
           <a href="./index.html#cartelera" class="nav-link-custom">Cartelera</a>
           <a href="./index.html#didxaguie" class="nav-link-custom">Diidxaguie'</a>
           <a href="./index.html#contacto" class="nav-link-custom">Contacto</a>
         </div>
+
+
+        <!-- Mobile toggle -->
+        <button class="btn d-lg-none" style="color:var(--guinda);font-size:1.4rem" onclick="toggleMobileNav()">
+          <i class="bi bi-list" id="mobileIcon"></i>
+        </button>
+      </div>
+
+      <!-- Mobile nav -->
+      <div id="mobileNav" style="display:none;padding:1rem 0">
+        <a href="./index.html#inicio" class="nav-link-custom d-block mb-1">Inicio</a>
+        <a href="./index.html#efemerides" class="nav-link-custom d-block mb-1">Efemérides</a>
+        <a href="./index.html#cartelera" class="nav-link-custom d-block mb-1">Cartelera</a>
+        <a href="./index.html#didxaguie" class="nav-link-custom d-block mb-1">Diidxaguie'</a>
+        <a href="./index.html#contacto" class="nav-link-custom d-block mb-1">Contacto</a>
       </div>
     </div>
   </nav>
@@ -227,7 +225,50 @@
       </div>
     </div>
   </footer>
-  <script>document.getElementById('anio').textContent = new Date().getFullYear();</script>
+
+  <script>
+    const nav1 = document.querySelector('.navbar-custom');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 0) {
+        nav1.classList.add('scrolled');
+      } else {
+        nav1.classList.remove('scrolled');
+      }
+    });
+    // Mobile nav toggle
+    function toggleMobileNav() {
+      const nav = document.getElementById('mobileNav');
+      const icon = document.getElementById('mobileIcon');
+      if (nav.style.display === 'none') {
+        nav.style.display = 'block';
+        icon.className = 'bi bi-x';
+        nav.classList.add('colorear');
+
+      } else {
+        nav.style.display = 'none';
+        icon.className = 'bi bi-list';
+        nav.classList.remove('colorear');
+
+
+      }
+    }
+
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        if (a.closest('#espacios, .esp-modales')) return;
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    })
+
+
+    document.getElementById('anio').textContent = new Date().getFullYear();</script>
+
 </body>
+
 
 </html>

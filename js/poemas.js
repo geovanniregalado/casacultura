@@ -100,6 +100,33 @@
   function renderizar(videos) {
     todosLosVideos = videos;
     dibujar();
+
+    // Corregir el destino si se llegó mediante un enlace interno
+    // como index.html#contacto
+    if (window.location.hash === "#contacto") {
+      const contenedor = document.getElementById("didxaguie-contenido");
+      const imagenes = [...contenedor.querySelectorAll("img")];
+
+      Promise.all(
+        imagenes.map((img) => {
+          if (img.complete) return Promise.resolve();
+
+          return new Promise((resolve) => {
+            img.addEventListener("load", resolve, { once: true });
+            img.addEventListener("error", resolve, { once: true });
+          });
+        }),
+      ).then(() => {
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            document.getElementById("contacto")?.scrollIntoView({
+              behavior: "auto",
+              block: "start",
+            });
+          });
+        });
+      });
+    }
   }
 
   function dibujar() {
